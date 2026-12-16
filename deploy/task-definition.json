@@ -8,11 +8,11 @@
     "cpuArchitecture": "X86_64",
     "operatingSystemFamily": "LINUX"
   },
-  "executionRoleArn": "arn:aws:iam::722751973687:role/edis-task-execution-role-v1",
+  "executionRoleArn": "arn:aws:iam::559570223055:role/edis-task-execution-role-v1",
   "containerDefinitions": [
     {
       "name": "edis",
-      "image": "722751973687.dkr.ecr.eu-north-1.amazonaws.com/edis-app:latest",
+      "image": "559570223055.dkr.ecr.eu-north-1.amazonaws.com/edis-app:latest",
       "essential": true,
       "portMappings": [
         {
@@ -49,11 +49,11 @@
       "secrets": [
         {
           "name": "GROQ_API_KEY",
-          "valueFrom": "arn:aws:secretsmanager:eu-north-1:722751973687:secret:edis/prod-v1-ub0ZIe:GROQ_API_KEY::"
+          "valueFrom": "arn:aws:secretsmanager:eu-north-1:559570223055:secret:edis/prod-v1-nIU3N7:GROQ_API_KEY::"
         },
         {
           "name": "HF_TOKEN",
-          "valueFrom": "arn:aws:secretsmanager:eu-north-1:722751973687:secret:edis/prod-v1-ub0ZIe:HF_TOKEN::"
+          "valueFrom": "arn:aws:secretsmanager:eu-north-1:559570223055:secret:edis/prod-v1-nIU3N7:HF_TOKEN::"
         }
       ],
       "healthCheck": {
